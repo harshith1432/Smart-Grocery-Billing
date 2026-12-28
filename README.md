@@ -1,5 +1,7 @@
 # Smart Grocery Billing & POS System
 
+[![CI](https://github.com/harshith1432/Smart-Grocery-Billing/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/Smart-Grocery-Billing/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 A modern, full-stack Grocery Store Billing and Point-of-Sale (POS) System built with Python, Flask, Neon PostgreSQL, and Bootstrap 5. This system simplifies inventory management for managers and accelerates the checkout process for cashiers with a dynamic, real-time cart and automatic invoice generation.
 
 ## 🌟 Key Features
